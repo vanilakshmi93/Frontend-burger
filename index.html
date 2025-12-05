@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant UI Fixed</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <ul id="menu">
+        <li>Home</li>
+        <li>Order</li>
+        <li>Food</li>
+        <li>Restaurant</li>
+        <li>Testimonials</li>
+        <li>Contact Us</li>
+    </ul>
+
+    <!-- FIXED BURGER ICON -->
+    <div class="menu-icon" id="menuBtn">☰</div>
+</nav>
+
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>LOREM IPSUM</h1>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id est vitae dolor rhoncus tristique. Maecenas metus quam, rhoncus euismod lorem in, sollicitudin viverra eros.
+        </p>
+        <button>Click Me</button>
+    </div>
+
+    <div class="hero-img">
+        <img src="assets/pexels-robin-stickel-70497.jpg" alt="Burger Image">
+    </div>
+</section>
+
+
+<!-- GALLERY SECTION -->
+<div class="wrap">
+    <div class="left-col">
+        <div class="crop"><img src="assets/pexels-rachel-claire-6752433.jpg" /></div>
+        <div class="crop"><img src="assets/pexels-eva-bronzini-6141651.jpg" /></div>
+    </div>
+
+    <div class="middle-col">
+        <img src="assets/pexels-mister-mister-3434523.jpg" />
+    </div>
+
+    <div class="card">
+        <small>LOREM IPSUM</small>
+        <h1>LOREM IPSUM<br>SET ADEMIR</h1>
+        <div class="cta">Click ➜</div>
+    </div>
+</div>
+
+
+<!-- MOBILE MENU TOGGLE -->
+<script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('menu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('open');
+    });
+</script>
+
+</body>
+</html>
